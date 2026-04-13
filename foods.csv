@@ -1,0 +1,31 @@
+food_name,meal_time,veg_type,cuisine,mood,spice_level,health_type,min_price,max_price,food_zone
+Poha,Breakfast,Veg,Maharashtrian,Light,Mild,Healthy,30,50,Quick Bites
+Upma,Breakfast,Veg,South Indian,Light,Mild,Healthy,30,60,Quick Bites
+Idli,Breakfast,Veg,South Indian,Light,Mild,Healthy,40,70,Healthy Picks
+Masala Dosa,Breakfast,Veg,South Indian,Comfort,Medium,Filling,60,120,Cafe Style
+Misal Pav,Breakfast,Veg,Maharashtrian,Spicy,Spicy,Filling,60,120,Local Street Food
+Vada Pav,Snacks,Veg,Street Food,Comfort,Medium,Junk,20,40,Local Street Food
+Pav Bhaji,Dinner,Veg,Street Food,Comfort,Medium,Junk,80,150,Local Street Food
+Cheese Sandwich,Snacks,Veg,Fast Food,Comfort,Mild,Junk,50,100,Cafe Style
+Veg Fried Rice,Lunch,Veg,Chinese,Comfort,Medium,Filling,100,180,Cafe Style
+Paneer Roll,Snacks,Veg,Fast Food,Heavy,Medium,Filling,90,160,Quick Bites
+Thali,Lunch,Veg,Indian,Heavy,Medium,Filling,120,220,Local Street Food
+Salad,Lunch,Veg,Healthy,Light,Mild,Healthy,80,150,Healthy Picks
+Momos,Snacks,Veg,Street Food,Spicy,Spicy,Junk,60,120,Local Street Food
+Burger,Snacks,Veg,Fast Food,Comfort,Medium,Junk,80,180,Cafe Style
+Pizza,Dinner,Veg,Fast Food,Comfort,Medium,Junk,120,300,Cafe Style
+Chicken Biryani,Lunch,Non-Veg,Indian,Heavy,Spicy,Filling,150,300,Local Street Food
+Chicken Roll,Snacks,Non-Veg,Fast Food,Heavy,Medium,Filling,100,180,Quick Bites
+Grilled Chicken,Dinner,Non-Veg,Healthy,Light,Mild,Healthy,180,300,Healthy Picks
+Egg Bhurji,Breakfast,Non-Veg,Indian,Comfort,Medium,Filling,50,100,Quick Bites
+Chicken Momos,Snacks,Non-Veg,Street Food,Spicy,Spicy,Junk,80,150,Local Street Food
+Fish Curry,Dinner,Non-Veg,Indian,Comfort,Medium,Filling,180,320,Healthy Picks
+Cold Coffee,Snacks,Veg,Cafe,Comfort,Mild,Junk,70,140,Cafe Style
+Veg Wrap,Lunch,Veg,Cafe,Light,Mild,Healthy,90,160,Cafe Style
+Fries,Snacks,Veg,Fast Food,Comfort,Medium,Junk,60,120,Cafe Style
+Samosa,Snacks,Veg,Street Food,Comfort,Medium,Junk,20,40,Local Street Food
+Pasta,Dinner,Veg,Cafe,Comfort,Mild,Filling,120,220,Cafe Style
+Omelette,Breakfast,Non-Veg,Indian,Light,Mild,Healthy,40,80,Quick Bites
+Chicken Sandwich,Snacks,Non-Veg,Cafe,Comfort,Mild,Filling,90,160,Cafe Style
+Paneer Tikka,Dinner,Veg,Indian,Spicy,Spicy,Filling,150,250,Cafe Style
+Khichdi,Dinner,Veg,Indian,Light,Mild,Healthy,70,130,Healthy Picks
